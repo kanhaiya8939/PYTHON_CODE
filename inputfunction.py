@@ -1,0 +1,6 @@
+a = input("enter your name is  :")
+print("my name is :",a)
+x= input("give me a your first number : ")
+y= input("give me a your second number : ")
+print(x+y)
+print(int(x)+int(y))
